@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JEETIPHONE REPAIR</title>
+<style>
+/* ====== Global Styles ====== */
+* {margin:0; padding:0; box-sizing:border-box;}
+body {
+    font-family: 'Arial', sans-serif;
+    line-height:1.6;
+    color:#333;
+    background: url('shop-bg.jpg') no-repeat center center fixed;
+    background-size: cover;
+}
+
+/* ====== Overlay / Premium Blur ====== */
+.overlay {
+    background: rgba(0,0,0,0.6);
+    backdrop-filter: blur(6px);
+    min-height:100vh;
+}
+
+/* ====== Header ====== */
+header {
+    text-align:center;
+    color:white;
+    padding:50px 20px;
+}
+header h1 {
+    font-size:2.8em;
+    letter-spacing:1px;
+}
+header p {
+    font-size:1.2em;
+    margin-top:10px;
+    color:#ddd;
+}
+header .btn {
+    display:inline-block;
+    padding:12px 20px;
+    margin:10px 5px;
+    background:#0a58ca;
+    color:white;
+    text-decoration:none;
+    border-radius:6px;
+    font-weight:bold;
+}
+header .btn.whatsapp {
+    background:#25D366;
+}
+
+/* ====== Section Styles ====== */
+section {
+    background: rgba(255,255,255,0.95);
+    margin:20px auto;
+    padding:30px;
+    max-width:900px;
+    border-radius:10px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.2);
+}
+section h2 {
+    color:#0a58ca;
+    margin-bottom:15px;
+    text-align:center;
+}
+section ul {
+    margin:10px 0 0 20px;
+}
+section ul li {
+    margin:8px 0;
+}
+
+/* ====== Image ====== */
+section img {
+    width:100%;
+    border-radius:10px;
+    margin-bottom:15px;
+}
+
+/* ====== Footer ====== */
+footer {
+    text-align:center;
+    padding:20px;
+    background:#111;
+    color:white;
+    font-size:0.9em;
+    margin-top:30px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="overlay">
+<!-- ====== HEADER ====== -->
+<header>
+<h1>JEETIPHONE REPAIR</h1>
+<p>iPhone & Android Repair | Motherboard | Screen | Battery | Accessories</p>
+<a class="btn" href="tel:98XXXXXXXX">Call Now</a>
+<a class="btn whatsapp" href="https://wa.me/9198XXXXXXXX">WhatsApp</a>
+</header>
+
+<!-- ====== Mobile Repair Section ====== -->
+<section>
+<h2>Mobile Repair Services</h2>
+<ul>
+<li>iPhone Screen Replacement & Back Glass Repair</li>
+<li>Battery Replacement (iPhone & Android)</li>
+<li>Charging Port / Speaker / Mic Repair</li>
+<li>Motherboard / Software Repair & Unlock</li>
+<li>Water Damage & Hardware Issues</li>
+</ul>
+</section>
+
+<!-- ====== Sale & Purchase Section ====== -->
+<section>
+<h2>Second-Hand Mobile Sale & Purchase</h2>
+<ul>
+<li>Buy / Sell Used Mobiles</li>
+<li>Exchange Available</li>
+<li>Refurbished Mobiles in Best Condition</li>
+<li>All Brands (iPhone, Samsung, Redmi, etc.)</li>
+</ul>
+<p><strong>💰 Call or WhatsApp for Best Deals & Offers</strong></p>
+<a class="btn" href="tel:98XXXXXXXX">Call Now</a>
+<a class="btn whatsapp" href="https://wa.me/9198XXXXXXXX">WhatsApp</a>
+</section>
+
+<!-- ====== Shop Photo Section ====== -->
+<section>
+<h2>Our Shop & Setup</h2>
+<img src="shop-photo.jpg" alt="JEETIPHONE REPAIR Shop">
+<p>Professional tools, genuine parts, and premium service for all mobile repairs.</p>
+</section>
+
+<!-- ====== Footer ====== -->
+<footer>
+<p>© 2026 JEETIPHONE REPAIR | Talwandi Mallian, Punjab</p>
+<p>All sales & repairs are done at the shop. Prices & availability may vary.</p>
+</footer>
+</div>
+
+</body>
+</html>
